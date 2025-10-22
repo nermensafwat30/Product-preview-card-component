@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Black: hsl(212, 21%, 14%);
+--Grey: hsl(228, 12%, 48%);
+--Cream: hsl(30, 38%, 92%);
+--White: hsl(0, 0%, 100%);
+--Green-500: hsl(158, 36%, 37%);
+--Green-700: hsl(158, 42%, 18%);
+
+}
+body{
+background-color: var(--Cream);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.img-card{
+    width: 50%;
+}
+img{
+    max-width: 100%;
+    height: 100%;
+
+}
+.container{
+    margin: 1rem;
+    border-radius: 15px;
+    background-color: white;
+    border-radius: 1rem;
+        overflow: hidden;
+
+    display: flex;
+    max-width: 450px;
+}
+.content-card{
+    width: 50%;
+    padding: 1.5rem;
+    color: var(--Grey);
+    display: grid;
+    gap: 1rem;
+
+
+}
+.container .content-card span{
+    letter-spacing: 6px;
+    font-size: 12px;
+}
+.container .content-card h1{
+  font-size: 1.7rem;
+  font-family: "Fraunces", serif;
+    color: var(--Black);
+    line-height: 1.2;
+
+}
+.content-card p{
+    line-height: 1.5;
+    font-size: 0.75rem;
+    font-family: "Montserrat", sans-serif;
+
+
+
+}
+.container .content-card  .price-card{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.container .content-card  .price-card p:nth-child(1)
+{
+    color: var(--Green-500);
+  font-family: "Fraunces", serif;
+font-weight: bold;
+    font-size: 1.8rem;
+}
+.container .content-card  .price-card p:nth-child(2){
+    font-size: 0.8rem;
+    text-decoration-line: line-through;
+}
+ button img{
+        height: 15px;
+        width: 16px;
+    }
+.container .content-card  button{
+    border: 0;
+    background-color: var(--Green-500);
+    color: var(--White);
+    border-radius: 5px;
+    padding: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
